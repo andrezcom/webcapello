@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Balayage | Efecto Parallax</title>
+    <!-- Incluyendo fuentes predeterminadas modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:ital,wght@0,300;0,400;0,700;0,900;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="logo-intro">SALÓN<br>STUDIO</div>
+        <div class="status-text">Cargando tu estilo...</div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo">
+            <span class="logo-light">HAIR</span><br>
+            <span class="logo-bold">BALAYAGE</span>
+        </div>
+        
+        <div class="header-actions">
+            <a href="#" class="btn-store">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                RESERVAR
+            </a>
+            
+            <button class="menu-btn" aria-label="Menu">
+                <span class="line line-1"></span>
+                <span class="line line-2"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Escena Principal -->
+    <main class="container" id="scene">
+        <div class="bg-lines"></div>
+
+        <!-- Imágenes Requeridas -->
+        <img src="./assets/base.jpg" class="base-subject" id="base" alt="Base">
+
+        <!-- Fragmentos Flotantes -->
+        <img src="./assets/pelo1.png" class="fragment" data-depth="0.12" style="top: 20%; left: 40%; width: 300px;" alt="Fragmento de Cabello 1">
+        <img src="./assets/pelo2.png" class="fragment" data-depth="-0.10" style="top: 50%; left: 30%; width: 250px;" alt="Fragmento de Cabello 2">
+        <img src="./assets/visor_neon.png" class="fragment" data-depth="0.20" style="top: 40%; left: 45%; width: 200px;" alt="Visor Neon Balayage">
+    </main>
+
+    <!-- Widget Inferior Izquierdo -->
+    <div class="footer-ui">
+        <div class="widget-card">
+            <div class="widget-text">SIGUIENTE SERVICIO:</div>
+            <div class="widget-title">BALAYAGE<br>RUBIO L10</div>
+        </div>
+        <div class="widget-tab">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="avatar-icon">
+                <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1.5"/>
+                <!-- Simplificación de icono avatar de peinado -->
+                <path d="M8 12 Q12 6 16 12 Q16 18 12 21 Q8 18 8 12" fill="transparent" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <span class="tab-text">STUDIO</span>
+        </div>
+    </div>
+
+    <!-- Estrella Inferior Derecha -->
+    <div class="star-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--sparkle-color)">
+            <path d="M12 0C12 6.627 17.373 12 24 12C17.373 12 12 17.373 12 24C12 17.373 6.627 12 0 12C6.627 12 12 6.627 12 0Z"/>
+        </svg>
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
